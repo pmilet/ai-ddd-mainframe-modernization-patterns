@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "taken_at": "2026-12-02T01:45:27Z",
+  "date": "2026-12-03",
+  "taken_at": "2026-12-03T06:41:32Z",
   "repo": "pmilet/ai-ddd-mainframe-modernization-patterns",
   "repo_stats": {
     "stars": 25,
@@ -15,11 +15,11 @@
   },
   "releases": {
     "count": 21,
-    "total_downloads": 331,
+    "total_downloads": 332,
     "assets": [
       {
         "name": "Agentic.Domain-Driven.Mainframe.Modernization.pdf",
-        "downloads": 143
+        "downloads": 144
       },
       {
         "name": "The.Rosetta.Conjecture.pdf",
